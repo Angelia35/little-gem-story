@@ -58,8 +58,6 @@ function validate(data) {
   const required = [
     ["budget", "preferred budget"],
     ["style", "preferred style"],
-    ["wrist", "wrist size"],
-    ["purpose", "purpose"],
     ["country", "delivery country"],
     ["email", "email"],
   ];
