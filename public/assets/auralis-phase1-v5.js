@@ -108,6 +108,7 @@
     return isValid;
   }
   function attribution() {
+    try { if (window.AuralisAttribution) return window.AuralisAttribution.get(); } catch (e) {}
     const current = {};
     const params = new URLSearchParams(window.location.search);
     [
@@ -131,6 +132,34 @@
       return current;
     }
   }
+  function safeReferrer() {
+    try {
+      const u = new URL(document.referrer);
+      if (!/^https?:$/.test(u.protocol)) return "";
+      return (u.origin + (u.hostname.replace(/^www\./i, "") === window.location.hostname.replace(/^www\./i, "") ? u.pathname : "")).slice(0, 500);
+    } catch (e) { return ""; }
+  }
+  // D1 is authoritative. Count a saved request once in this tab, even if notification fails.
+  const trackedRequests = new Set();
+  function trackSaved(result) {
+    if (!result || result.saved !== true || !result.requestId) return;
+    const id = String(result.requestId);
+    const key = "auralis_conversion_counted:" + id;
+    if (trackedRequests.has(id)) return;
+    try { if (sessionStorage.getItem(key)) return; } catch (e) {}
+    if (typeof gtag !== "function") return;
+    const isTest = /\btest\s+only\b/i.test([v("name"), v("style"), v("notes")].join(" "));
+    const source = attribution();
+    track(isTest ? "custom_request_test_submitted" : "custom_request_submitted", {
+      event_category: "lead",
+      method: "direct_submit",
+      request_id: id,
+      notification_status: result.emailSent === true ? "sent" : "failed",
+      landing_path: source.landing_path || window.location.pathname,
+    });
+    trackedRequests.add(id);
+    try { sessionStorage.setItem(key, "1"); } catch (e) {}
+  }
   function payload() {
     const source = attribution();
     return {
@@ -150,8 +179,8 @@
       website: v("website"),
       startedAt: startedAt,
       idempotencyKey: idempotencyKey,
-      pageUrl: window.location.href.slice(0, 500),
-      referrer: String(document.referrer || "").slice(0, 500),
+      pageUrl: (window.location.origin + window.location.pathname).slice(0, 500),
+      referrer: source.external_referrer || safeReferrer(),
       timezone: (Intl.DateTimeFormat().resolvedOptions().timeZone || "").slice(
         0,
         100,
@@ -209,8 +238,9 @@
         body: JSON.stringify(payload()),
       });
       const result = await response.json().catch(() => ({}));
-      if (!response.ok) {
-        if (result.saved && result.requestId) {
+      if (!response.ok || result.ok !== true || result.saved !== true || !result.requestId) {
+        if (result.saved === true && result.requestId) {
+          trackSaved(result);
           setStatus(
             "Your request was saved as " +
               result.requestId +
@@ -236,13 +266,7 @@
           " within 1–2 business days.",
         "success",
       );
-      track("custom_request_submitted", {
-        event_category: "lead",
-        method: "direct_submit",
-        request_id: result.requestId,
-        budget: v("budget"),
-        route: v("route"),
-      });
+      trackSaved(result);
       form.reset();
       started = false;
       startedAt = Date.now();
