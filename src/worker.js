@@ -5,7 +5,7 @@ const JSON_HEADERS = {
 };
 
 const EMAIL_FROM = "Auralis Website <requests@send.auralisgems.com>";
-const EMAIL_TO = "hello@auralisgems.com";
+const EMAIL_TO = "auralisgems@outlook.com";
 
 const LIMITS = {
   budget: 80,
