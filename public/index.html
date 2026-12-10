@@ -298,12 +298,39 @@ button,input,textarea{font:inherit}
   }
 }
 
+
+/* DTC homepage catalog: scoped layout; original product files are unchanged. */
+.home-catalog{background:var(--paper);padding:34px max(22px,4vw) 38px;border-bottom:1px solid var(--line)}
+.home-catalog-head{max-width:1280px;margin:0 auto 22px;display:flex;align-items:flex-end;justify-content:space-between;gap:18px}
+.home-catalog-head h2{font:500 clamp(30px,3vw,43px)/1.1 Georgia,"Times New Roman",serif;margin:8px 0}
+.home-catalog-head p{color:var(--muted);margin:0;font-size:14px}
+.home-catalog-grid{max-width:1280px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.home-catalog-card{min-width:0;background:#fff;border:1px solid var(--line);overflow:hidden}
+.home-catalog-photo{display:block;aspect-ratio:1/1;background:#f7f2ec;overflow:hidden}
+.home-catalog-photo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.home-catalog-copy{padding:15px 16px 18px}
+.home-catalog-copy h3{font:500 19px/1.24 Georgia,"Times New Roman",serif;margin:6px 0}
+.home-catalog-copy h3 a{text-decoration:none}
+.home-catalog-price{font-size:16px;font-weight:700;color:var(--forest);margin:8px 0}
+.home-catalog-link{font-size:12px;font-weight:700;color:var(--forest);text-underline-offset:3px}
+.home-catalog-note{text-align:center;font-size:12px;color:var(--muted);margin:18px auto 12px}
+.home-catalog-bottom{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+@media(max-width:640px){
+.home-catalog{padding:25px 14px 28px}
+.home-catalog-head{display:block;margin-bottom:16px}
+.home-catalog-head .btn{margin-top:12px}
+.home-catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.home-catalog-copy{padding:10px}
+.home-catalog-copy h3{font-size:16px}
+.home-catalog-price{font-size:14px}
+}
+
 </style>
 <script defer src="/assets/auralis-attribution-v1.js?v=1"></script>
 </head>
 <body>
 
-<div class="topline">Custom crystal bracelets · Fully custom generally starts around US$60 · Quote before payment</div>
+<div class="topline">Explore individual bracelet designs · Personalize your own · Quote before payment</div>
 
 <header class="header">
   <div class="nav">
@@ -329,14 +356,13 @@ button,input,textarea{font:inherit}
 
 <section class="hero">
   <div class="hero-copy">
-    <div class="eyebrow">Crystal Jewelry · Custom Design</div>
-    <h1>Custom Crystal Bracelets for a More Meaningful You</h1>
-    <p class="lead">Choose by color, reference photo, birth date, Five Elements inspiration or a meaningful gift idea. We shape your starting point into a personal bracelet direction.</p>
+    <div class="eyebrow">Crystal Bracelets · Meaningful Jewelry</div>
+    <h1>Crystal Bracelets &amp; Custom Jewelry</h1>
+    <p class="lead">Explore individual bracelet designs for everyday wear, meaningful gifts and your personal style. Choose a pictured piece or create a custom bracelet around your colors, story or inspiration.</p>
 
     <div class="btnrow">
-      <a class="btn primary" href="/custom-order#request-form">Start Your Custom Bracelet →</a>
-      <a class="btn secondary" href="#shop">Explore Real Directions</a>
-      <a class="btn secondary" href="/shop-bracelets">Shop Bracelets →</a>
+      <a class="btn primary" href="/shop-bracelets">Shop Bracelets →</a>
+      <a class="btn secondary" href="/custom-order#request-form">Create Your Own Bracelet</a>
     </div>
 
     <div class="benefits">
@@ -354,48 +380,73 @@ button,input,textarea{font:inherit}
   </div>
 </section>
 
-<section class="shelf" id="shop">
-  <div class="shelf-head">
-    <div class="eyebrow">Real Crystals. Real Design Directions.</div>
-    <h2>Explore real directions before you decide.</h2>
+
+
+<section class="home-catalog" id="shop" aria-labelledby="home-catalog-title">
+  <div class="home-catalog-head">
+    <div><div class="eyebrow">Auralis Jewelry · Everyday, Signature &amp; Atelier</div>
+    <h2 id="home-catalog-title">Explore Our Bracelets</h2>
+    <p>Individual designs with listed prices. Choose a style that feels like you.</p></div>
+    <a class="btn secondary" href="/shop-bracelets">Shop All 12 Bracelets →</a>
   </div>
-
-  <div class="products">
-    <article class="card">
-      <div class="card-photo"><img src="/assets/product-clear.webp" alt="Clear crystal bracelet"></div>
-      <h3>Clear & Pure</h3>
-      <div class="meta">Clear · Light · New beginnings</div>
-      <div class="quote">Custom from US$60 →</div>
+  <div class="home-catalog-grid">
+    <article class="home-catalog-card">
+      <a class="home-catalog-photo" href="/products/violet-blossom-charm-bracelet"><img src="/assets/alj-0007-main.png" alt="Ivory-toned irregular bead bracelet with gold-toned flower details and a deep violet drop charm" loading="lazy" width="800" height="800"></a>
+      <div class="home-catalog-copy">
+        <div class="eyebrow">Everyday</div>
+        <h3><a href="/products/violet-blossom-charm-bracelet">Violet Blossom Charm Bracelet</a></h3>
+        <p class="home-catalog-price">US$39</p>
+        <a class="home-catalog-link" href="/products/violet-blossom-charm-bracelet">View Bracelet →</a>
+      </div>
     </article>
-
-    <article class="card">
-      <div class="card-photo"><img src="/assets/product-rose.webp" alt="Rose quartz bracelet"></div>
-      <h3>Love & Kindness</h3>
-      <div class="meta">Soft pink · Gift friendly · Gentle</div>
-      <div class="quote">Custom from US$60 →</div>
+    <article class="home-catalog-card">
+      <a class="home-catalog-photo" href="/products/midnight-minimalist-bracelet"><img src="/assets/alj-0008-main.png" alt="Slim dark-toned bracelet with small round beads and a larger irregular dark focal detail displayed on a wooden tray" loading="lazy" width="1276" height="1276"></a>
+      <div class="home-catalog-copy">
+        <div class="eyebrow">Signature</div>
+        <h3><a href="/products/midnight-minimalist-bracelet">Midnight Minimalist Bracelet</a></h3>
+        <p class="home-catalog-price">US$79</p>
+        <a class="home-catalog-link" href="/products/midnight-minimalist-bracelet">View Bracelet →</a>
+      </div>
     </article>
-
-    <article class="card">
-      <div class="card-photo"><img src="/assets/product-purple.webp" alt="Purple crystal bracelet"></div>
-      <h3>Moonlit Violet</h3>
-      <div class="meta">Purple · Expressive · Modern</div>
-      <div class="quote">Custom from US$60 →</div>
+    <article class="home-catalog-card">
+      <a class="home-catalog-photo" href="/products/ember-red-beaded-bracelet"><img src="/assets/alj-0009-main.png" alt="Bracelet of large rounded red, brown and translucent warm-toned beads with a decorative metal-toned spacer" loading="lazy" width="1199" height="1199"></a>
+      <div class="home-catalog-copy">
+        <div class="eyebrow">Signature</div>
+        <h3><a href="/products/ember-red-beaded-bracelet">Ember Red Beaded Bracelet</a></h3>
+        <p class="home-catalog-price">US$89</p>
+        <a class="home-catalog-link" href="/products/ember-red-beaded-bracelet">View Bracelet →</a>
+      </div>
     </article>
-
-    <article class="card">
-      <div class="card-photo"><img src="/assets/product-colorful.webp" alt="Colorful custom crystal bracelet"></div>
-      <h3>Colorful You</h3>
-      <div class="meta">Personalized · Layered · Playful</div>
-      <div class="quote">Custom from US$60 →</div>
+    <article class="home-catalog-card">
+      <a class="home-catalog-photo" href="/products/green-mist-beaded-bracelet"><img src="/assets/alj-0010-main.jpeg" alt="Rounded translucent-looking green beads with darker green inclusions" loading="lazy" width="800" height="800"></a>
+      <div class="home-catalog-copy">
+        <div class="eyebrow">Signature</div>
+        <h3><a href="/products/green-mist-beaded-bracelet">Green Mist Beaded Bracelet</a></h3>
+        <p class="home-catalog-price">US$119</p>
+        <a class="home-catalog-link" href="/products/green-mist-beaded-bracelet">View Bracelet →</a>
+      </div>
     </article>
-
-    <article class="card">
-      <div class="card-photo"><img src="/assets/product-dark.webp" alt="Dark crystal bracelet with silver details"></div>
-      <h3>Strength & Grounding</h3>
-      <div class="meta">Dark stone · Silver detail · Statement</div>
-      <div class="quote">Custom from US$60 →</div>
+    <article class="home-catalog-card">
+      <a class="home-catalog-photo" href="/products/clear-blue-light-bracelet"><img src="/assets/alj-0011-main.jpeg" alt="Bracelet with clear-looking, milky white and pale blue beads in rounded and angular shapes on a wooden display tray" loading="lazy" width="958" height="1278"></a>
+      <div class="home-catalog-copy">
+        <div class="eyebrow">Atelier</div>
+        <h3><a href="/products/clear-blue-light-bracelet">Clear Blue Light Bracelet</a></h3>
+        <p class="home-catalog-price">US$159</p>
+        <a class="home-catalog-link" href="/products/clear-blue-light-bracelet">View Bracelet →</a>
+      </div>
+    </article>
+    <article class="home-catalog-card">
+      <a class="home-catalog-photo" href="/products/aries-zodiac-gift-bracelet"><img src="/assets/alj-0012-main.jpeg" alt="Orange and light-toned beaded bracelet displayed in a red Aries zodiac-themed box" loading="lazy" width="1600" height="1600"></a>
+      <div class="home-catalog-copy">
+        <div class="eyebrow">Everyday</div>
+        <h3><a href="/products/aries-zodiac-gift-bracelet">Aries Zodiac Gift Bracelet</a></h3>
+        <p class="home-catalog-price">US$49</p>
+        <a class="home-catalog-link" href="/products/aries-zodiac-gift-bracelet">View Bracelet →</a>
+      </div>
     </article>
   </div>
+  <p class="home-catalog-note">Available by request. Confirm availability, fit and delivery charges before payment.</p>
+  <div class="home-catalog-bottom"><a class="btn primary" href="/shop-bracelets">View All Bracelets →</a> <a class="btn secondary" href="/gift-guide">Explore Gift Ideas →</a></div>
 </section>
 
 <section class="how-section">
@@ -494,6 +545,50 @@ button,input,textarea{font:inherit}
   </article>
 </section>
 
+<section class="shelf" id="design-directions">
+  <div class="shelf-head">
+    <div class="eyebrow">Real Crystals. Real Design Directions.</div>
+    <h2>Explore real directions before you decide.</h2>
+  </div>
+
+  <div class="products">
+    <article class="card">
+      <div class="card-photo"><img src="/assets/product-clear.webp" alt="Clear crystal bracelet"></div>
+      <h3>Clear & Pure</h3>
+      <div class="meta">Clear · Light · New beginnings</div>
+      <div class="quote">Custom from US$60 →</div>
+    </article>
+
+    <article class="card">
+      <div class="card-photo"><img src="/assets/product-rose.webp" alt="Rose quartz bracelet"></div>
+      <h3>Love & Kindness</h3>
+      <div class="meta">Soft pink · Gift friendly · Gentle</div>
+      <div class="quote">Custom from US$60 →</div>
+    </article>
+
+    <article class="card">
+      <div class="card-photo"><img src="/assets/product-purple.webp" alt="Purple crystal bracelet"></div>
+      <h3>Moonlit Violet</h3>
+      <div class="meta">Purple · Expressive · Modern</div>
+      <div class="quote">Custom from US$60 →</div>
+    </article>
+
+    <article class="card">
+      <div class="card-photo"><img src="/assets/product-colorful.webp" alt="Colorful custom crystal bracelet"></div>
+      <h3>Colorful You</h3>
+      <div class="meta">Personalized · Layered · Playful</div>
+      <div class="quote">Custom from US$60 →</div>
+    </article>
+
+    <article class="card">
+      <div class="card-photo"><img src="/assets/product-dark.webp" alt="Dark crystal bracelet with silver details"></div>
+      <h3>Strength & Grounding</h3>
+      <div class="meta">Dark stone · Silver detail · Statement</div>
+      <div class="quote">Custom from US$60 →</div>
+    </article>
+  </div>
+</section>
+
 <section class="faq-section">
   <div class="section-wrap">
     <div class="section-label">Questions, answered</div>
@@ -589,6 +684,7 @@ button,input,textarea{font:inherit}
   <div class="footer-inner">
     <a class="brand" href="/">AURALIS<small>JEWELRY</small></a>
     <div class="footer-links">
+      <a href="/shop-bracelets">Shop</a>
       <a href="/about-us">About</a>
       <a href="/gift-guide">Gift Guide</a>
       <a href="/guides/">Guides</a>
