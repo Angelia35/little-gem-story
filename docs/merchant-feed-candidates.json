@@ -32,7 +32,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 270,
+        "declared_image_height": 270,
+        "image_dimension_check_required": true,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0002",
@@ -48,7 +59,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 340,
+        "declared_image_height": 340,
+        "image_dimension_check_required": true,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0003",
@@ -64,7 +86,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 255,
+        "declared_image_height": 255,
+        "image_dimension_check_required": true,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0004",
@@ -80,7 +113,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 340,
+        "declared_image_height": 340,
+        "image_dimension_check_required": true,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0005",
@@ -96,7 +140,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 289,
+        "declared_image_height": 289,
+        "image_dimension_check_required": true,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0006",
@@ -112,7 +167,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 255,
+        "declared_image_height": 255,
+        "image_dimension_check_required": true,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0007",
@@ -128,7 +194,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 800,
+        "declared_image_height": 800,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0008",
@@ -144,7 +221,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1276,
+        "declared_image_height": 1276,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0009",
@@ -160,7 +248,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1199,
+        "declared_image_height": 1199,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0010",
@@ -176,7 +275,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 800,
+        "declared_image_height": 800,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0011",
@@ -192,7 +302,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 958,
+        "declared_image_height": 1278,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0012",
@@ -208,7 +329,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1600,
+        "declared_image_height": 1600,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0013",
@@ -224,7 +356,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1440,
+        "declared_image_height": 1440,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0014",
@@ -240,7 +383,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 800,
+        "declared_image_height": 800,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0015",
@@ -256,7 +410,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1063,
+        "declared_image_height": 1063,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0016",
@@ -272,7 +437,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1000,
+        "declared_image_height": 1000,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0017",
@@ -288,7 +464,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1200,
+        "declared_image_height": 1200,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0018",
@@ -304,7 +491,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 2500,
+        "declared_image_height": 2500,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0019",
@@ -320,7 +518,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1200,
+        "declared_image_height": 1200,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0020",
@@ -336,7 +545,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 800,
+        "declared_image_height": 800,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0021",
@@ -352,7 +572,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1200,
+        "declared_image_height": 1200,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0022",
@@ -368,7 +599,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 800,
+        "declared_image_height": 800,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0023",
@@ -384,7 +626,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1280,
+        "declared_image_height": 1280,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0024",
@@ -400,7 +653,18 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 800,
+        "declared_image_height": 800,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     },
     {
       "id": "ALJ-0025",
@@ -416,7 +680,35 @@
       "mpn": null,
       "identifier_exists": null,
       "image_reviewed_for_merchant": false,
-      "eligible_for_submission": false
+      "eligible_for_submission": false,
+      "source_audit": {
+        "title_sku_price_image_reference_match": true,
+        "visible_price_match": true,
+        "product_description_present": true,
+        "declared_image_width": 1276,
+        "declared_image_height": 1276,
+        "image_dimension_check_required": false,
+        "actual_image_dimensions_verified": false,
+        "availability_status": "request_only_not_verified",
+        "direct_return_policy_link_present": false
+      }
     }
-  ]
+  ],
+  "source_audit": {
+    "date": "2026-12-15",
+    "main_commit": "4e3c45f075766d24caac0f1b709d3faffb7894b6",
+    "scope": "25 product detail HTML files; source comparison only, not live HTTP or binary/visual image inspection",
+    "title_sku_price_and_primary_image_reference_matching": 25,
+    "visible_price_matching": 25,
+    "product_jsonld_brand_label": "Auralis Jewelry (site label only; manufacturer brand remains unverified)",
+    "request_only_products": 25,
+    "product_pages_missing_direct_return_policy_link": 25,
+    "return_policy_page_deployed": "https://auralisgems.com/return-policy",
+    "merchant_return_policy_saved_verified": false,
+    "shipping_policy_verified": false,
+    "declared_image_dimensions_below_500": 6,
+    "image_rule_effective": "2027-01-31",
+    "image_rule_source": "https://support.google.com/merchants/answer/12159030?hl=en",
+    "limitations": "HTML width and height attributes are not proof of actual file resolution. Image bytes, clarity, overlays, identity/brand, inventory, checkout and merchant settings remain unverified."
+  }
 }
