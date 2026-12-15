@@ -40,9 +40,13 @@
         "declared_image_width": 270,
         "declared_image_height": 270,
         "image_dimension_check_required": true,
-        "actual_image_dimensions_verified": false,
+        "actual_image_dimensions_verified": true,
         "availability_status": "request_only_not_verified",
-        "direct_return_policy_link_present": false
+        "direct_return_policy_link_present": false,
+        "actual_image_width": 270,
+        "actual_image_height": 270,
+        "image_dimension_verification": "PNG IHDR header in main at 4e3c45f",
+        "requires_high_resolution_original": true
       }
     },
     {
@@ -67,9 +71,13 @@
         "declared_image_width": 340,
         "declared_image_height": 340,
         "image_dimension_check_required": true,
-        "actual_image_dimensions_verified": false,
+        "actual_image_dimensions_verified": true,
         "availability_status": "request_only_not_verified",
-        "direct_return_policy_link_present": false
+        "direct_return_policy_link_present": false,
+        "actual_image_width": 340,
+        "actual_image_height": 340,
+        "image_dimension_verification": "PNG IHDR header in main at 4e3c45f",
+        "requires_high_resolution_original": true
       }
     },
     {
@@ -94,9 +102,13 @@
         "declared_image_width": 255,
         "declared_image_height": 255,
         "image_dimension_check_required": true,
-        "actual_image_dimensions_verified": false,
+        "actual_image_dimensions_verified": true,
         "availability_status": "request_only_not_verified",
-        "direct_return_policy_link_present": false
+        "direct_return_policy_link_present": false,
+        "actual_image_width": 255,
+        "actual_image_height": 255,
+        "image_dimension_verification": "PNG IHDR header in main at 4e3c45f",
+        "requires_high_resolution_original": true
       }
     },
     {
@@ -121,9 +133,13 @@
         "declared_image_width": 340,
         "declared_image_height": 340,
         "image_dimension_check_required": true,
-        "actual_image_dimensions_verified": false,
+        "actual_image_dimensions_verified": true,
         "availability_status": "request_only_not_verified",
-        "direct_return_policy_link_present": false
+        "direct_return_policy_link_present": false,
+        "actual_image_width": 340,
+        "actual_image_height": 340,
+        "image_dimension_verification": "PNG IHDR header in main at 4e3c45f",
+        "requires_high_resolution_original": true
       }
     },
     {
@@ -148,9 +164,13 @@
         "declared_image_width": 289,
         "declared_image_height": 289,
         "image_dimension_check_required": true,
-        "actual_image_dimensions_verified": false,
+        "actual_image_dimensions_verified": true,
         "availability_status": "request_only_not_verified",
-        "direct_return_policy_link_present": false
+        "direct_return_policy_link_present": false,
+        "actual_image_width": 289,
+        "actual_image_height": 289,
+        "image_dimension_verification": "PNG IHDR header in main at 4e3c45f",
+        "requires_high_resolution_original": true
       }
     },
     {
@@ -175,9 +195,13 @@
         "declared_image_width": 255,
         "declared_image_height": 255,
         "image_dimension_check_required": true,
-        "actual_image_dimensions_verified": false,
+        "actual_image_dimensions_verified": true,
         "availability_status": "request_only_not_verified",
-        "direct_return_policy_link_present": false
+        "direct_return_policy_link_present": false,
+        "actual_image_width": 255,
+        "actual_image_height": 255,
+        "image_dimension_verification": "PNG IHDR header in main at 4e3c45f",
+        "requires_high_resolution_original": true
       }
     },
     {
@@ -709,6 +733,14 @@
     "declared_image_dimensions_below_500": 6,
     "image_rule_effective": "2027-01-31",
     "image_rule_source": "https://support.google.com/merchants/answer/12159030?hl=en",
-    "limitations": "HTML width and height attributes are not proof of actual file resolution. Image bytes, clarity, overlays, identity/brand, inventory, checkout and merchant settings remain unverified."
+    "limitations": "HTML width and height attributes are not proof of actual file resolution. Image bytes, clarity, overlays, identity/brand, inventory, checkout and merchant settings remain unverified.",
+    "actual_image_dimensions_verified_count": 6,
+    "actual_image_dimensions_below_500_confirmed": 6,
+    "product_policy_link_patch": {
+      "pr": 30,
+      "head": "4d65a84b0c9f37098e24d1eaf7ad12dd2d263fbf",
+      "count": 25,
+      "status": "draft; not deployed"
+    }
   }
 }
